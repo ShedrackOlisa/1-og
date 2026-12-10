@@ -631,7 +631,7 @@ card.appendChild(actions);
 
 /* ===== 300x250 Random Ad Banner =====
    1) Add/edit your ads in the ADS list below.
-   2) Put <div class="sa-ad-slot"></div> in your HTML wherever the ad should show.
+   2) Put  in your HTML wherever the ad should show.
    Each page load picks a random ad. Several slots on one page will show different ads.
 
    Per ad:  img, url, alt  (required)
@@ -755,7 +755,7 @@ card.appendChild(actions);
 
 
 /* ===== ZiphyNet "Featured" ad - place under your <h1> =====
-   1) Put    <div class="sa-ad-slot"></div> right under your <h1>.
+   1) Put     right under your <h1>.
    2) Set the image and link below.
    Responsive: fills the width on phones, max 420px on desktop. */
 (function () {
